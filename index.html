@@ -1,562 +1,236 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>设计规范图谱 · 614 份网站设计规范的可视化图鉴</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>规范精选 · SPEC PICKS — 从 614 份网站设计规范里，挑出值得多看一眼的</title>
+<meta name="description" content="六个设计基本功，每页只讲一件事；二十份值得多看一眼的规范，一屏一份。由 614 份网站设计规范与 560 张真实首页实拍聚合而成。">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#090a0e">
+<meta property="og:title" content="规范精选 · SPEC PICKS — 从 614 份网站设计规范里，挑出值得多看一眼的">
+<meta property="og:description" content="六个设计基本功，每页只讲一件事；二十份值得多看一眼的规范，一屏一份。由 614 份网站设计规范与 560 张真实首页实拍聚合而成。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%232338c9'/%3E%3Cstop offset='1' stop-color='%236c8bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='13' y='13' width='17' height='17' rx='5' fill='%23fff'/%3E%3Crect x='34' y='13' width='17' height='17' rx='5' fill='%23fff' opacity='.55'/%3E%3Crect x='13' y='34' width='17' height='17' rx='5' fill='%23fff' opacity='.55'/%3E%3Ccircle cx='42.5' cy='42.5' r='8.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235b5bd6'/><rect x='22' y='22' width='24' height='56' rx='6' fill='white' opacity='.95'/><rect x='54' y='22' width='24' height='30' rx='6' fill='white' opacity='.6'/></svg>">
+<script>(function(){try{var t=localStorage.getItem("sp-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
 </head>
-<body data-page="index" data-root="">
-<header class="topbar"><div class="topbar-in">
-  <a class="brand" href="index.html"><span class="brand-mark">规</span><span class="brand-t">设计规范图谱<small>DESIGN SPEC ATLAS</small></span></a>
-  <nav class="nav"><a href="index.html" class="on">图库</a><a href="compare.html" class="">对比</a><a href="docs/top50.html" class="">榜单</a><a href="docs/catalog-247.html" class="">总目录</a><a href="docs/method-v2.html" class="">方法论</a></nav>
-  <button class="search-trigger" id="searchTrigger"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>搜索规范…<kbd>⌘K</kbd></button>
-</div></header>
-<main class="wrap">
-  <section class="hero e-hero">
-    <div class="e-hero-copy">
-      <p class="e-eyebrow"><span class="e-dot"></span>DESIGN SPEC ATLAS · 614 份规范</p>
-      <h1>把 614 份设计规范，<br><span class="e-grad">变成一面可以看的墙。</span></h1>
-      <p class="e-lead">中国 301 · 全球 274 · 补充 39。每份规范保留真实首页实拍与提取出的色板、字阶、圆角、间距和组件证据。先看画面，再查参数。</p>
-      <div class="hero-acts">
-        <button class="btn btn-p" id="heroSearch">⌘K 全文检索</button>
-        <a class="btn" href="compare.html">并排对比</a>
-        <a class="btn" href="docs/top50.html">精选 50 榜</a>
+<body data-page="home" class="page-home">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="规范精选 · 首页">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2338c9"/><stop offset="1" stop-color="#6c8bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff"/><rect x="17" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><rect x="6.5" y="17" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><circle cx="21.25" cy="21.25" r="4.25" fill="#fff"/></svg></span>
+      <span class="brand-t">规范精选<small>SPEC PICKS</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航"><a class="nav-link is-active" href="index.html" aria-current="page">首页</a><div class="nav-drop" data-drop>
+        <button class="nav-link nav-drop-btn" type="button" aria-expanded="false" aria-haspopup="true">六个基本功<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav-menu" role="menu" aria-label="六个基本功">
+          <div class="nav-menu-head"><span>SIX SKILLS</span><em>每一页只讲一件事</em></div>
+          <a href="color.html" class="nav-menu-item"><i>01</i><b>色彩</b><span>COLOR</span></a><a href="type.html" class="nav-menu-item"><i>02</i><b>字体</b><span>TYPE</span></a><a href="shape.html" class="nav-menu-item"><i>03</i><b>圆角</b><span>SHAPE</span></a><a href="space.html" class="nav-menu-item"><i>04</i><b>间距</b><span>SPACE</span></a><a href="layout.html" class="nav-menu-item"><i>05</i><b>断点</b><span>LAYOUT</span></a><a href="motion.html" class="nav-menu-item"><i>06</i><b>动效</b><span>MOTION</span></a>
+        </div>
+      </div><a class="nav-link" href="picks.html">精选二十屏</a><a class="nav-link" href="catalog.html">全部规范</a><a class="nav-link" href="about.html">方法</a></nav>
+    <div class="nav-actions">
+      
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换浅色 / 深色主题" title="切换浅色 / 深色">
+        <span class="tt-sun"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.8 12h2.4M18.8 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></span><span class="tt-moon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a7.2 7.2 0 1 0 10.8 10.8Z"/></svg></span>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开导航菜单" aria-expanded="false" data-menu-toggle><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-label="封面">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>DESIGN SPEC PICKS · 614 份规范 · 20 屏精选</p>
+      <h1>把 614 份设计规范，<br>挑成一本<span class="hero-keyword">能翻完<svg class="kw-underline" viewBox="0 0 220 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12C46 4 98 15 142 8c28-4 52-2 74 3" fill="none" stroke="url(#kug)" stroke-width="4.5" stroke-linecap="round"/><defs><linearGradient id="kug" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3d5cff"/><stop offset=".55" stop-color="#9db4ff"/><stop offset="1" stop-color="#5b7cff"/></linearGradient></defs></svg></span>的画册。</h1>
+      <p class="hero-sub">不堆榜单，不摆仪表盘。六个设计基本功，每页只讲一件事；二十份值得多看一眼的规范，一屏一份。</p>
+      <div class="hero-actions">
+        <a class="btn btn-main" href="#skills">从六个基本功开始 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+        <a class="btn btn-ghost" href="picks.html">直接看二十屏 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+      <ul class="hero-stats" aria-label="数据概览">
+        <li><b>614</b><span>份规范</span></li>
+        <li><b>560</b><span>张首页实拍</span></li>
+        <li><b>6</b><span>项基本功</span></li>
+        <li><b>20</b><span>屏精选</span></li>
+      </ul>
+    </div>
+    <a class="hero-cue" href="#skills" aria-label="向下滚动到六个基本功"><span class="cue-line" aria-hidden="true"></span>向下</a>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">SIX SKILLS · 六个基本功</p>
+        <h2>做规范这件事，<br><span class="muted">拆开只有六页。</span></h2>
+        <p class="sec-sub">每一页只回答一个问题。主图由 614 份规范的采样数据现场绘制，旁边放三张真实首页实拍作为证据。</p>
+      </div>
+      <ol class="skill-track reveal" aria-hidden="true">
+        <li class="on"><i></i><span>01</span></li><li class=""><i></i><span>02</span></li><li class=""><i></i><span>03</span></li><li class=""><i></i><span>04</span></li><li class=""><i></i><span>05</span></li><li class=""><i></i><span>06</span></li>
+      </ol>
+      <div class="skill-grid">
+        <a class="skill-card reveal" href="color.html" style="--d:0ms">
+          <div class="skill-art"><svg viewBox="0 0 132 72" aria-hidden="true">
+      <circle cx="34" cy="36" r="19" fill="#2f6bf0"/>
+      <circle cx="58" cy="36" r="19" fill="#6c8bff" opacity=".72"/>
+      <circle cx="82" cy="36" r="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 4"/>
+      <circle cx="106" cy="36" r="8" fill="currentColor" opacity=".8"/>
+      <path d="M8 62h116" stroke="currentColor" stroke-width="1" opacity=".25"/>
+    </svg></div>
+          <div class="skill-head"><span class="skill-no">01</span><h3>色彩<small>COLOR</small></h3></div>
+          <p class="skill-claim">先定一种蓝，再留九种灰。</p>
+          <p class="skill-short">94 份精编色板里，蓝色占掉 47%。</p>
+          <span class="skill-go">进入这一页 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a><a class="skill-card reveal" href="type.html" style="--d:60ms">
+          <div class="skill-art"><svg viewBox="0 0 132 72" aria-hidden="true">
+      <text x="6" y="56" font-size="54" font-weight="800" fill="currentColor" letter-spacing="-2">Aa</text>
+      <path d="M84 24h40M84 36h30M84 48h36M84 60h20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
+      <circle cx="78" cy="14" r="3" fill="#6c8bff"/>
+    </svg></div>
+          <div class="skill-head"><span class="skill-no">02</span><h3>字体<small>TYPE</small></h3></div>
+          <p class="skill-claim">正文 16px，标题才敢放大。</p>
+          <p class="skill-short">16px 与 14px 是绝对底座；Inter 出现在 127 个站点。</p>
+          <span class="skill-go">进入这一页 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a><a class="skill-card reveal" href="shape.html" style="--d:120ms">
+          <div class="skill-art"><svg viewBox="0 0 132 72" aria-hidden="true">
+      <rect x="10" y="14" width="44" height="44" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+      <rect x="62" y="14" width="44" height="44" rx="16" fill="#2f6bf0" opacity=".9"/>
+      <circle cx="108" cy="24" r="4" fill="currentColor"/>
+      <path d="M12 32h40" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 4" opacity=".5"/>
+    </svg></div>
+          <div class="skill-head"><span class="skill-no">03</span><h3>圆角<small>SHAPE</small></h3></div>
+          <p class="skill-claim">圆角不抢戏：4、8、12 三种就够了。</p>
+          <p class="skill-short">4px 出现最多（213 份规范），8px 紧随其后（185 份）。</p>
+          <span class="skill-go">进入这一页 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a><a class="skill-card reveal" href="space.html" style="--d:180ms">
+          <div class="skill-art"><svg viewBox="0 0 132 72" aria-hidden="true">
+      <g fill="currentColor">
+        <rect x="10" y="26" width="10" height="20" rx="2"/><rect x="22" y="26" width="10" height="20" rx="2" opacity=".7"/>
+      </g>
+      <rect x="42" y="18" width="28" height="36" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 4" opacity=".6"/>
+      <g fill="#6c8bff">
+        <rect x="80" y="26" width="10" height="20" rx="2"/><rect x="92" y="26" width="10" height="20" rx="2"/><rect x="104" y="26" width="10" height="20" rx="2"/><rect x="116" y="26" width="10" height="20" rx="2"/>
+      </g>
+      <path d="M10 60h116" stroke="currentColor" stroke-width="1" opacity=".25"/>
+    </svg></div>
+          <div class="skill-head"><span class="skill-no">04</span><h3>间距<small>SPACE</small></h3></div>
+          <p class="skill-claim">间距是 4 的倍数，偶尔是 8。</p>
+          <p class="skill-short">16 / 8 / 12 / 4 是最常见的四档间距，全是 4 的倍数。</p>
+          <span class="skill-go">进入这一页 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a><a class="skill-card reveal" href="layout.html" style="--d:240ms">
+          <div class="skill-art"><svg viewBox="0 0 132 72" aria-hidden="true">
+      <rect x="8" y="12" width="76" height="48" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <rect x="16" y="20" width="26" height="32" rx="2" fill="currentColor" opacity=".2"/>
+      <rect x="46" y="20" width="30" height="14" rx="2" fill="#2f6bf0" opacity=".85"/>
+      <rect x="46" y="38" width="30" height="14" rx="2" fill="currentColor" opacity=".25"/>
+      <rect x="92" y="20" width="18" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <rect x="116" y="26" width="10" height="34" rx="3" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".6"/>
+    </svg></div>
+          <div class="skill-head"><span class="skill-no">05</span><h3>断点<small>LAYOUT</small></h3></div>
+          <p class="skill-claim">所有布局，都在 768 这个数字前低头。</p>
+          <p class="skill-short">768px 是 208 份规范共同的折页线；桌面端的主断点在 1024 与 1200。</p>
+          <span class="skill-go">进入这一页 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a><a class="skill-card reveal" href="motion.html" style="--d:300ms">
+          <div class="skill-art"><svg viewBox="0 0 132 72" aria-hidden="true">
+      <path d="M10 58C46 58 58 14 122 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M10 58C46 58 58 58 122 58" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 5" opacity=".45"/>
+      <circle cx="10" cy="58" r="4.5" fill="currentColor"/>
+      <circle cx="122" cy="14" r="6" fill="#2f6bf0"/>
+      <path d="M96 26h18M92 36h22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".4"/>
+    </svg></div>
+          <div class="skill-head"><span class="skill-no">06</span><h3>动效<small>MOTION</small></h3></div>
+          <p class="skill-claim">动效的黄金长度：0.2 到 0.3 秒。</p>
+          <p class="skill-short">289 份规范记录了动效时长，0.3s 最多（149 份），0.2s 紧随其后（134 份）。</p>
+          <span class="skill-go">进入这一页 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a>
       </div>
     </div>
-    <div class="e-hero-mosaic" aria-label="规范站点首页截图精选">
-      <a class="e-cover e-cover-big" href="sites/CN-001.html">
-        <img src="assets/shots/CN-001.webp" alt="TDesign 首页截图" width="800" height="500">
-        <span><b>TDesign 企业级设计体系</b><em>腾讯 · 深度提取 · 评分 100</em></span>
-      </a>
-      <a class="e-cover" href="sites/CN-002.html">
-        <img src="assets/shots/CN-002.webp" alt="Ant Design 首页截图" width="800" height="500">
-        <span><b>Ant Design</b><em>阿里巴巴 / 蚂蚁 · 深度提取</em></span>
-      </a>
-      <a class="e-cover" href="sites/GL-062.html">
-        <img src="assets/shots/GL-062.webp" alt="Fluent 2 首页截图" width="800" height="500">
-        <span><b>Fluent 2</b><em>Microsoft · 深度提取</em></span>
-      </a>
-    </div>
-    <div class="e-stats">
-      <div class="e-stat e-stat-main"><b>614</b><span>份规范文档</span></div>
-      <div class="e-stat"><b>560</b><span>首页实拍截图</span></div>
-      <div class="e-stat"><b>301</b><span>中国站点</span></div>
-      <div class="e-stat"><b>274</b><span>全球站点</span></div>
-      <div class="e-stat"><b>59</b><span>深度提取</span></div>
-      <div class="e-stat"><b>195</b><span>CSS 级实证</span></div>
-      <div class="e-stat"><b>39</b><span>补充提取</span></div>
+  </section>
+
+  <section class="section section-tight" aria-label="本期封面">
+    <div class="wrap">
+      <article class="cover-card reveal">
+        <div class="cover-copy">
+          <p class="kicker">COVER · 本期封面 01 / 20</p>
+          <h3 class="cover-title">TDesign<br>企业级设计体系</h3>
+          <p class="cover-org">腾讯 · 深度提取 · 评分 100</p>
+          <p class="cover-note">白色展厅里只放一座钴蓝色的 T 字雕塑——6 个品牌色里，三个都是蓝。</p>
+          <span class="palette-dots"><i style="background:#0052d9" title="#0052d9"></i><i style="background:#059465" title="#059465"></i><i style="background:#cf6e2d" title="#cf6e2d"></i><i style="background:#c64751" title="#c64751"></i><i style="background:#4582e6" title="#4582e6"></i><i style="background:#366ef4" title="#366ef4"></i></span>
+          <a class="btn btn-main btn-sm" href="picks.html">看精选二十屏 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </div>
+        <a class="cover-shot" href="picks.html" aria-label="查看精选二十屏">
+          <img src="assets/picks/CN-001.webp" alt="TDesign 企业级设计体系 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+          <span class="cover-shot-cap">首页实拍 · 2026-12-13</span>
+        </a>
+      </article>
     </div>
   </section>
-  <div class="recent" id="recentBar" hidden>
-    <span class="recent-l">最近浏览</span><div id="recentChips" class="recent-chips"></div>
-  </div>
-  <div class="filterbar" id="filterBar">
-    <div class="fgroup seg" id="segRegion">
-      <button data-v="全部" class="on">全部</button><button data-v="中国">中国</button><button data-v="全球">全球</button><button data-v="补充">补充</button>
+
+  <section class="section section-tight" aria-label="继续逛">
+    <div class="wrap">
+      <div class="path-grid">
+        <a class="path-card reveal" href="picks.html" style="--d:0ms">
+          <span class="path-ico"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span>
+          <h3>精选二十屏</h3>
+          <p>一屏一份规范：一张大图、一句话、一组色板。上下滚动就能翻完。</p>
+          <span class="path-go">翻画册 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a>
+        <a class="path-card reveal" href="catalog.html" style="--d:70ms">
+          <span class="path-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span>
+          <h3>全部 614 份</h3>
+          <p>按名称、机构、行业或色值搜索，按区域与提取深度筛选，点开就是完整规范。</p>
+          <span class="path-go">去搜索 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a>
+        <a class="path-card reveal" href="about.html" style="--d:140ms">
+          <span class="path-ico"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          <h3>方法与口径</h3>
+          <p>数据从哪来、六个基本功怎么算的、二十屏怎么挑的，以及已知的局限。</p>
+          <span class="path-go">看说明 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+        </a>
+      </div>
     </div>
-    <div class="fgroup seg" id="segTier">
-      <button data-v="全部" class="on">全部深度</button><button data-v="深度">深度</button><button data-v="CSS级">CSS级</button><button data-v="其他">完整/精编</button>
-    </div>
-    <select id="fIndustry"><option value="">全部行业</option></select>
-    <select id="fSort">
-      <option value="score">按评分排序</option>
-      <option value="id">按编号排序</option>
-      <option value="title">按名称排序</option>
-      <option value="chars">按篇幅排序</option>
-    </select>
-    <input id="gridSearch" placeholder="在图库中筛选…">
-    <span class="fcount" id="fCount"></span>
-  </div>
-  <div class="quickbar" id="quickBar" hidden><span class="quick-t">分类</span><span class="quick-chips" id="quickChips"></span></div>
-  <section class="grid" id="grid"></section>
-  <div class="empty" id="empty" hidden>没有匹配的规范，换个筛选条件试试。</div>
+  </section>
 </main>
-<footer class="foot">数据正本：桌面「05_网站设计规范md库」· 生成于 2026-10-07 · 深度=无头渲染四阶段提取 / CSS级=静态实证受限报告 · 预览为真实规范原文渲染 · 首页截图为 2026-12-13 未登录态实拍（1440×900），点击可打开原站</footer>
-<div class="search-ov" id="searchOv" hidden>
-  <div class="search-panel">
-    <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <input id="searchInput" placeholder="搜索站点 / 组织 / 行业 / 规范正文…" autocomplete="off">
-      <kbd>ESC</kbd></div>
-    <div class="search-hint" id="searchHint">输入 2 个字符以上开始检索 · 回车跳转第一条 · 全文检索首次会加载索引</div>
-    <div class="search-results" id="searchResults"></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="规范精选 · 首页"><span class="brand-mark"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2338c9"/><stop offset="1" stop-color="#6c8bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff"/><rect x="17" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><rect x="6.5" y="17" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><circle cx="21.25" cy="21.25" r="4.25" fill="#fff"/></svg></span><span class="brand-t">规范精选<small>SPEC PICKS</small></span></a>
+        <p>从 614 份网站设计规范里，挑出值得多看一眼的。每页只讲一件事。</p>
+        <button class="theme-pill" type="button" data-theme-toggle aria-label="切换浅色 / 深色主题"><span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.8 12h2.4M18.8 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>浅色</span><span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a7.2 7.2 0 1 0 10.8 10.8Z"/></svg>深色</span></button>
+      </div>
+      <div class="foot-col">
+        <h4>六个基本功</h4>
+        <a href="color.html"><i>01</i>色彩</a><a href="type.html"><i>02</i>字体</a><a href="shape.html"><i>03</i>圆角</a><a href="space.html"><i>04</i>间距</a><a href="layout.html"><i>05</i>断点</a><a href="motion.html"><i>06</i>动效</a>
+      </div>
+      <div class="foot-col">
+        <h4>图册</h4>
+        <a href="picks.html">精选二十屏</a>
+        <a href="catalog.html">全部 614 份</a>
+        <a href="about.html">方法与口径</a>
+      </div>
+      <div class="foot-col">
+        <h4>数据</h4>
+        <span>614 份规范</span>
+        <span>560 张首页实拍</span>
+        <span>59 份深度提取</span>
+        <span>195 份 CSS 级实证</span>
+        <span>更新于 2026-12-27</span>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <span>© 2026 规范精选 · SPEC PICKS</span>
+      <span>首页实拍 2026-12-13 · 学习研究用途 · 版权归各站点所有</span>
+    </div>
+    <div class="foot-word" aria-hidden="true">SPEC PICKS.</div>
   </div>
-</div>
-<script src="assets/catalog.js"></script>
-<script src="assets/shots.js"></script>
-<script>/* 分类快捷筛选：AI 产品 / 应用榜 */
-(function () {
-  var C = window.DSA_CATALOG; if (!C) return;
-  var box = document.getElementById('quickChips'), bar = document.getElementById('quickBar');
-  var sel = document.getElementById('fIndustry'); if (!box || !bar || !sel) return;
-  var groups = [{ label: 'AI 产品', re: /^AI\// }, { label: '应用榜', re: /^应用\// }];
-  var html = '';
-  groups.forEach(function (g) {
-    var inds = C.industries.filter(function (i) { return g.re.test(i); });
-    if (!inds.length) return;
-    html += '<span class="quick-t">' + g.label + '</span>';
-    inds.forEach(function (i) {
-      var n = C.entries.filter(function (e) { return e.industry === i; }).length;
-      html += '<button data-ind="' + i.replace(/"/g, '&quot;') + '">' + i.replace(/^AI\//, '').replace(/^应用\//, '') + ' ' + n + '</button>';
-    });
-  });
-  if (!html) return;
-  box.innerHTML = html; bar.hidden = false;
-  box.addEventListener('click', function (ev) {
-    var b = ev.target.closest('button'); if (!b) return;
-    Array.prototype.forEach.call(box.querySelectorAll('button'), function (x) { x.classList.toggle('on', x === b); });
-    sel.value = b.getAttribute('data-ind'); sel.dispatchEvent(new Event('change'));
-  });
-  sel.addEventListener('change', function () {
-    Array.prototype.forEach.call(box.querySelectorAll('button'), function (x) { x.classList.toggle('on', x.getAttribute('data-ind') === sel.value); });
-  });
-})();
-</script>
-
-<script>/* 规范图谱 · 前端行为 */
-(function () {
-  'use strict';
-  const $ = (s, el) => (el || document).querySelector(s);
-  const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
-  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  const page = document.body.dataset.page;
-  const root = document.body.dataset.root || '';
-  const LS_CMP = 'dsa.compare', LS_RECENT = 'dsa.recent';
-
-  // ---------- shared helpers ----------
-  function toast(msg) {
-    let t = $('.toast');
-    if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
-    t.textContent = msg;
-    t.classList.add('on');
-    clearTimeout(t._h);
-    t._h = setTimeout(() => t.classList.remove('on'), 1600);
-  }
-  function copyText(s, msg) {
-    const done = () => toast(msg || '已复制');
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(s).then(done, () => fallback());
-    } else fallback();
-    function fallback() {
-      const ta = document.createElement('textarea');
-      ta.value = s; ta.style.cssText = 'position:fixed;opacity:0';
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动选择'); }
-      ta.remove();
-    }
-  }
-  function getCmp() { try { return JSON.parse(localStorage.getItem(LS_CMP)) || []; } catch (e) { return []; } }
-  function setCmp(a) { localStorage.setItem(LS_CMP, JSON.stringify(a.slice(0, 4))); }
-  function cmpAdd(id, title) {
-    const a = getCmp();
-    if (a.find((x) => x.id === id)) { toast('已在对列表中'); return false; }
-    if (a.length >= 4) { toast('对比台最多 4 份，请先移除'); return false; }
-    a.push({ id, title }); setCmp(a); toast('已加入对比（' + a.length + '/4）'); return true;
-  }
-  function cmpRemove(id) { setCmp(getCmp().filter((x) => x.id !== id)); }
-
-  function lum(hex) {
-    const h = hex.replace('#', '');
-    const r = parseInt(h.slice(0, 2), 16) / 255, g = parseInt(h.slice(2, 4), 16) / 255, b = parseInt(h.slice(4, 6), 16) / 255;
-    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
-  }
-  function monogram(e, small) {
-    const t = (e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2) || '?';
-    const bg = e.palette && e.palette[0] ? e.palette[0] : '#5b5bd6';
-    const fg = lum(bg) > 0.6 ? '#1a1a1a' : '#fff';
-    return `<span class="mono" style="background:${esc(bg)};color:${fg}">${esc(t)}</span>`;
-  }
-  function stripHTML(e, h) {
-    const pal = (e.palette && e.palette.length ? e.palette : ['#8a8fa3']).slice(0, 6);
-    return `<div class="pstrip" style="height:${h || 56}px">${pal.map((c) => `<span style="flex:1;background:${esc(c)}"></span>`).join('')}</div>`;
-  }
-  function tierCls(t) {
-    return t === '深度' ? 'b-deep' : t === 'CSS级' ? 'b-css' : t === '精编' ? 'b-ref' : 'b-misc';
-  }
-  function regionCls(r) { return r === '中国' ? 'b-cn' : r === '全球' ? 'b-gl' : 'b-x'; }
-  function badge(cls, txt) { return `<span class="badge ${cls}">${esc(txt)}</span>`; }
-
-  // highlight helper (plain text -> escaped with <mark>)
-  function hl(text, q) {
-    const e = esc(text);
-    if (!q) return e;
-    const idx = text.toLowerCase().indexOf(q.toLowerCase());
-    if (idx < 0) return e;
-    return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx + q.length)) + '</mark>' + esc(text.slice(idx + q.length));
-  }
-
-  // ---------- search overlay ----------
-  let fulltextLoading = false;
-  function loadFulltext() {
-    if (window.DSA_FULLTEXT || fulltextLoading) return;
-    fulltextLoading = true;
-    const s = document.createElement('script');
-    s.src = root + 'assets/fulltext.js';
-    s.onload = () => { fulltextLoading = false; if (pendingSearch) doSearch(pendingSearch); };
-    s.onerror = () => { fulltextLoading = false; };
-    document.head.appendChild(s);
-  }
-  let pendingSearch = null;
-  let results = [], sel = 0;
-
-  const ov = $('#searchOv'), input = $('#searchInput'), resBox = $('#searchResults'), hint = $('#searchHint');
-  function openSearch() {
-    ov.hidden = false;
-    document.body.style.overflow = 'hidden';
-    input.value = ''; lastQ = '';
-    resBox.innerHTML = '<div class="sr-empty">输入关键词检索 614 份规范 · 支持「TDesign」「Fluent」「保险」等站点/组织/行业/正文词</div>';
-    setTimeout(() => input.focus(), 30);
-    loadFulltext();
-  }
-  function closeSearch() { ov.hidden = true; document.body.style.overflow = ''; }
-  $('#searchTrigger').addEventListener('click', openSearch);
-  const hs = $('#heroSearch'); if (hs) hs.addEventListener('click', openSearch);
-  ov.addEventListener('click', (e) => { if (e.target === ov) closeSearch(); });
-  document.addEventListener('keydown', (e) => {
-    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); ov.hidden ? openSearch() : closeSearch(); }
-    if (e.key === 'Escape' && !ov.hidden) closeSearch();
-    if (!ov.hidden) {
-      if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
-      if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
-      if (e.key === 'Enter' && results[sel]) { location.href = results[sel].href; }
-    }
-  });
-  function moveSel(d) {
-    if (!results.length) return;
-    sel = (sel + d + results.length) % results.length;
-    paintSel();
-  }
-  function paintSel() {
-    $$('.sr-item', resBox).forEach((el, i) => el.classList.toggle('cur', i === sel));
-    const cur = $$('.sr-item', resBox)[sel];
-    if (cur) cur.scrollIntoView({ block: 'nearest' });
-  }
-  let lastQ = '';
-  input.addEventListener('input', () => {
-    const q = input.value.trim();
-    if (q === lastQ) return;
-    lastQ = q;
-    doSearch(q);
-  });
-  function matchEntry(e, toks) {
-    const hay = {
-      title: (e.title || ''), org: (e.org || ''), industry: (e.industry || ''),
-      domain: (e.domain || ''), url: (e.url || ''), topic: (e.topic0 || ''), sum: (e.summary || ''),
-    };
-    for (const t of toks) {
-      const tl = t.toLowerCase();
-      let w = 0;
-      if (hay.title.toLowerCase().includes(tl)) w += 100;
-      if (hay.org.toLowerCase().includes(tl)) w += 40;
-      if (hay.industry.toLowerCase().includes(tl)) w += 30;
-      if (hay.domain.toLowerCase().includes(tl) || hay.url.toLowerCase().includes(tl)) w += 20;
-      if (hay.topic.toLowerCase().includes(tl)) w += 15;
-      if (hay.sum.toLowerCase().includes(tl)) w += 10;
-      if (!w) {
-        if (window.DSA_FULLTEXT) {
-          const ft = window.DSA_FULLTEXT[e.id];
-          if (ft && ft.toLowerCase().includes(tl)) w += 6;
-          else return 0;
-        } else return 0;
-      }
-      e._w = (e._w || 0) + w;
-    }
-    return e._w;
-  }
-  function doSearch(q) {
-    if (q.length < 2) {
-      resBox.innerHTML = '<div class="sr-empty">输入 2 个字符以上开始检索</div>';
-      results = []; return;
-    }
-    const toks = q.split(/\s+/).filter(Boolean);
-    const cat = window.DSA_CATALOG ? window.DSA_CATALOG.entries : (window.DSA_PAGE ? [window.DSA_PAGE] : []);
-    const scored = [];
-    for (const e of cat) { e._w = 0; const w = matchEntry(e, toks); if (w > 0) scored.push([w, e]); }
-    if (!window.DSA_FULLTEXT) {
-      hint.textContent = '正在启用全文检索…（元数据结果已先行展示）';
-      pendingSearch = q;
-    } else {
-      hint.textContent = '全文检索已启用 · 回车打开第一条 · ESC 关闭';
-    }
-    scored.sort((a, b) => b[0] - a[0]);
-    results = scored.slice(0, 30).map(([w, e]) => ({
-      href: root + (e.id && e.id.indexOf('doc:') === 0 ? 'docs/' + e.id.slice(4) + '.html' : 'sites/' + e.id + '.html'),
-      e, w,
-    }));
-    sel = 0;
-    if (!results.length) {
-      resBox.innerHTML = '<div class="sr-empty">没有找到「' + esc(q) + '」相关的规范</div>';
-      return;
-    }
-    resBox.innerHTML = results.map((r, i) => {
-      const e = r.e;
-      let snippet = '';
-      if (window.DSA_FULLTEXT) {
-        const ft = window.DSA_FULLTEXT[e.id] || '';
-        const tl = toks[0].toLowerCase();
-        const idx = ft.toLowerCase().indexOf(tl);
-        if (idx >= 0) {
-          const s = Math.max(0, idx - 28);
-          snippet = '…' + esc(ft.slice(s, idx)) + '<mark>' + esc(ft.slice(idx, idx + toks[0].length)) + '</mark>' + esc(ft.slice(idx + toks[0].length, idx + toks[0].length + 60)) + '…';
-        }
-      }
-      const meta = [e.region, e.tier, e.org, e.industry].filter(Boolean).map((x) => esc(x)).join(' · ');
-      return `<div class="sr-item ${i === sel ? 'cur' : ''}" data-i="${i}">
-        ${monogram(e)}
-        <div class="sr-main">
-          <div class="sr-t">${hl(e.title || '', toks[0])}</div>
-          <div class="sr-s">${snippet || meta}</div>
-        </div>
-        <span class="badge ${regionCls(e.region || '补充')}">${esc(e.region || '补充')}</span>
-      </div>`;
-    }).join('');
-    $$('.sr-item', resBox).forEach((el) => {
-      el.addEventListener('click', () => { location.href = results[+el.dataset.i].href; });
-      el.addEventListener('mousemove', () => { sel = +el.dataset.i; paintSel(); });
-    });
-  }
-
-  // ---------- index page ----------
-  if (page === 'index') {
-    const C = window.DSA_CATALOG;
-    const grid = $('#grid'), empty = $('#empty'), fCount = $('#fCount');
-    const state = { region: '全部', tier: '全部', industry: '', sort: 'score', q: '' };
-    // industry options
-    const fInd = $('#fIndustry');
-    C.industries.forEach((ind) => {
-      const o = document.createElement('option');
-      o.value = ind; o.textContent = ind; fInd.appendChild(o);
-    });
-    // recent
-    try {
-      const rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
-      if (rec.length) {
-        $('#recentBar').hidden = false;
-        $('#recentChips').innerHTML = rec.slice(0, 8).map((r) =>
-          `<a href="sites/${esc(r.id)}.html">${stripHTML({ palette: r.pal }, 18).replace('class="pstrip"', 'class="pstrip" style="width:22px;height:14px;border-radius:4px;overflow:hidden;flex:none"')} ${esc(r.title)}</a>`).join('');
-      }
-    } catch (e) {}
-    function tierMatch(e, t) {
-      if (t === '全部') return true;
-      if (t === '深度') return e.tier === '深度';
-      if (t === 'CSS级') return e.tier === 'CSS级';
-      return e.tier !== '深度' && e.tier !== 'CSS级';
-    }
-    function filtered() {
-      let list = C.entries.filter((e) =>
-        (state.region === '全部' || e.region === state.region) &&
-        tierMatch(e, state.tier) &&
-        (!state.industry || e.industry === state.industry));
-      if (state.q) {
-        const qs = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-        list = list.filter((e) => {
-          const hay = [e.title, e.org, e.industry, e.domain, e.url, e.topic0].filter(Boolean).join(' ').toLowerCase();
-          return qs.every((q) => hay.includes(q));
-        });
-      }
-      const by = state.sort;
-      list = list.slice().sort((a, b) => {
-        if (by === 'score') return (b.score || -1) - (a.score || -1) || a.id.localeCompare(b.id);
-        if (by === 'title') return String(a.title).localeCompare(String(b.title), 'zh');
-        if (by === 'chars') return (b.chars || 0) - (a.chars || 0);
-        return a.id.localeCompare(b.id);
-      });
-      return list;
-    }
-    // homepage screenshots (assets/shots.js) + source-site link for every card
-    const SHOTS = (window.DSA_SHOTS && window.DSA_SHOTS.items) || {};
-    const hostOf = (e) => { try { return new URL(e.url).hostname.replace(/^www\./, ''); } catch (err) { return ''; } };
-    function paletteOf(e) {
-      const pal = (e.palette && e.palette.length ? e.palette : []).concat(e.neutrals || []);
-      return pal.filter((c) => /^#[0-9a-fA-F]{3,8}$/.test(c)).slice(0, 6);
-    }
-    function paletteDots(e) {
-      const pal = paletteOf(e);
-      if (!pal.length) return '<span>暂无取色</span>';
-      return pal.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}"></i>`).join('');
-    }
-    function initialsOf(e) {
-      const t = String(e.title || '?').replace(/[^\p{L}\p{N}]/gu, '').slice(0, 2);
-      return esc(t || '?');
-    }
-    function media(e) {
-      if (!SHOTS[e.id]) {
-        const pal = paletteOf(e);
-        const a = pal[0] || '#2997ff', b = pal[1] || '#8e5bff', c = pal[2] || '#121216';
-        return `<div class="shot shot-na shot-gen" style="background:linear-gradient(135deg, ${esc(a)} 0%, ${esc(b)} 55%, ${esc(c)} 100%)"><span class="gen-mono">${initialsOf(e)}</span><span class="gen-note">${esc(e.tier || '规范')} · 暂无首页截图</span></div>`;
-      }
-      return `<div class="shot"><img src="${esc(SHOTS[e.id])}" alt="${esc(e.title)} 首页截图" loading="lazy" decoding="async" width="800" height="500"></div>`;
-    }
-    function paint() {
-      const list = filtered();
-      fCount.textContent = list.length + ' / ' + C.entries.length + ' 份';
-      empty.hidden = list.length > 0;
-      const cmpIds = getCmp().map((x) => x.id);
-      grid.innerHTML = list.map((e) => `
-        <article class="card" data-id="${esc(e.id)}" tabindex="0" role="link" aria-label="${esc(e.title)}">
-          <div class="card-cover">
-            ${media(e)}
-            <div class="cover-badges">${badge(regionCls(e.region), e.region)}${badge(tierCls(e.tier), e.tier)}</div>
-            <span class="pill-score ${e.score ? '' : 'na'}">${e.score ? '★ ' + e.score : '未评分'}</span>
-            <button class="card-add ${cmpIds.includes(e.id) ? 'is-on' : ''}" data-id="${esc(e.id)}" title="加入对比">＋</button>
-            <span class="cover-view">查看规范 →</span>
-          </div>
-          <div class="card-body">
-            <div class="card-t">
-              <h3>${esc(e.title)}</h3>
-              <div class="card-org">${esc(e.org || e.domain || hostOf(e) || '—')}${e.industry ? ' · ' + esc(e.industry) : ''}</div>
-            </div>
-            <div class="card-foot">
-              <div class="palette" title="品牌色板">${paletteDots(e)}</div>
-              ${e.url ? `<a class="card-site" href="${esc(e.url)}" target="_blank" rel="noopener" title="${esc(e.url)}">原站 ↗</a>` : ''}
-            </div>
-          </div>
-        </article>`).join('');
-    }
-    grid.addEventListener('click', (ev) => {
-      const add = ev.target.closest('.card-add');
-      if (add) {
-        ev.stopPropagation();
-        const id = add.dataset.id;
-        const e = C.entries.find((x) => x.id === id);
-        if (cmpAdd(id, e.title)) { add.classList.add('is-on'); }
-        return;
-      }
-      if (ev.target.closest('a')) return; // source-site links open in their own tab
-      const card = ev.target.closest('.card');
-      if (card) location.href = 'sites/' + card.dataset.id + '.html';
-    });
-    grid.addEventListener('keydown', (ev) => {
-      if (ev.key === 'Enter' && !ev.target.closest('a')) {
-        const card = ev.target.closest('.card');
-        if (card) location.href = 'sites/' + card.dataset.id + '.html';
-      }
-    });
-    $$('#segRegion button').forEach((b) => b.addEventListener('click', () => {
-      $$('#segRegion button').forEach((x) => x.classList.remove('on'));
-      b.classList.add('on'); state.region = b.dataset.v; paint();
-    }));
-    $$('#segTier button').forEach((b) => b.addEventListener('click', () => {
-      $$('#segTier button').forEach((x) => x.classList.remove('on'));
-      b.classList.add('on'); state.tier = b.dataset.v; paint();
-    }));
-    fInd.addEventListener('change', () => { state.industry = fInd.value; paint(); });
-    $('#fSort').addEventListener('change', (ev) => { state.sort = ev.target.value; paint(); });
-    $('#gridSearch').addEventListener('input', (ev) => { state.q = ev.target.value.trim(); paint(); });
-    paint();
-  }
-
-  // ---------- detail & doc pages ----------
-  if (page === 'detail' || page === 'doc') {
-    const md = window.DSA_MD || '';
-    const btnCopy = $('#copyMd');
-    if (btnCopy) btnCopy.addEventListener('click', () => copyText(md, '已复制 Markdown 原文（' + (md.length / 1000).toFixed(1) + 'k 字）'));
-    const btnCss = $('#copyCss');
-    if (btnCss) btnCss.addEventListener('click', () => {
-      const p = window.DSA_PAGE;
-      const lines = [':root {'];
-      (p.palette || []).forEach((c, i) => lines.push('  --brand-' + (i + 1) + ': ' + c + ';'));
-      lines.push('  --canvas: ' + p.canvas + ';', '  --ink: ' + p.ink + ';');
-      (p.fonts || []).forEach((f, i) => lines.push('  --font-' + (i + 1) + ": '" + f + "';"));
-      (p.radii || []).forEach((r, i) => lines.push('  --radius-' + (i + 1) + ': ' + r + ';'));
-      (p.spaces || []).forEach((s, i) => lines.push('  --space-' + (i + 1) + ': ' + s + ';'));
-      lines.push('}');
-      copyText(lines.join('\n'), '已复制 CSS 变量（' + (lines.length - 2) + ' 个）');
-    });
-    const btnCmp = $('#addCompare');
-    if (btnCmp) {
-      const p = window.DSA_PAGE;
-      const sync = () => {
-        const on = getCmp().find((x) => x.id === p.id);
-        btnCmp.textContent = on ? '✓ 已在对列表' : '＋ 加入对比';
-        btnCmp.classList.toggle('is-on', !!on);
-      };
-      btnCmp.addEventListener('click', () => {
-        if (getCmp().find((x) => x.id === p.id)) { cmpRemove(p.id); }
-        else cmpAdd(p.id, p.title);
-        sync();
-      });
-      sync();
-    }
-    // swatch copy
-    $$('.swatch').forEach((s) => s.addEventListener('click', () => {
-      copyText(s.dataset.hex, '已复制 ' + s.dataset.hex);
-      s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash');
-    }));
-    // TOC scrollspy
-    const tocLinks = $$('.toc a');
-    if (tocLinks.length && 'IntersectionObserver' in window) {
-      const map = new Map();
-      tocLinks.forEach((a) => {
-        const id = a.getAttribute('href').slice(1);
-        const h = document.getElementById(id);
-        if (h) map.set(h, a);
-      });
-      const io = new IntersectionObserver((ents) => {
-        ents.forEach((en) => {
-          if (en.isIntersecting) {
-            tocLinks.forEach((a) => a.classList.remove('cur'));
-            const a = map.get(en.target);
-            if (a) { a.classList.add('cur'); }
-          }
-        });
-      }, { rootMargin: '-70px 0px -70% 0px' });
-      map.forEach((_, h) => io.observe(h));
-    }
-    // recent
-    if (page === 'detail' && window.DSA_PAGE) {
-      try {
-        const p = window.DSA_PAGE;
-        let rec = JSON.parse(localStorage.getItem(LS_RECENT)) || [];
-        rec = rec.filter((r) => r.id !== p.id);
-        rec.unshift({ id: p.id, title: p.title, pal: p.palette });
-        localStorage.setItem(LS_RECENT, JSON.stringify(rec.slice(0, 8)));
-      } catch (e) {}
-    }
-  }
-
-  // ---------- compare page ----------
-  if (page === 'compare') {
-    const board = $('#compareBoard'), emptyEl = $('#compareEmpty');
-    const C = window.DSA_CATALOG;
-    function render() {
-      const list = getCmp().map((x) => C.entries.find((e) => e.id === x.id)).filter(Boolean);
-      emptyEl.hidden = list.length >= 1;
-      if (!list.length) { board.innerHTML = ''; return; }
-      const n = list.length;
-      const rows = [];
-      const row = (label, cells) => rows.push(
-        `<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
-           <div class="cmp-cell head"><div class="cmp-label" style="margin:14px 0 0">${label}</div></div>${cells.join('')}
-         </div>`);
-      const cell = (e, html) => `<div class="cmp-cell">${html}</div>`;
-      // header
-      rows.push(`<div class="cmp-row" style="grid-template-columns:150px repeat(${n},minmax(200px,1fr))">
-        <div class="cmp-cell head"></div>
-        ${list.map((e) => `<div class="cmp-cell head"><div class="cmp-h">${monogram(e)}
-          <div style="min-width:0"><h3><a href="sites/${esc(e.id)}.html">${esc(e.title)}</a></h3>
-          <div class="sub">${esc(e.region)} · ${esc(e.tier)}${e.score ? ' · ★' + e.score : ''}</div></div>
-          <button class="cmp-x" data-id="${esc(e.id)}" title="移除">✕</button></div></div>`).join('')}
-      </div>`);
-      row('品牌色板', list.map((e) => cell(e, e.palette && e.palette.length
-        ? `<div class="cmp-sw">${e.palette.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}" data-hex="${esc(c)}"></i>`).join('')}</div>`
-        : '<span class="dim">未解析到</span>')));
-      row('画布 / 文字', list.map((e) => cell(e, `<span class="cv-mono"><i class="cdot" style="background:${esc(e.canvas)}"></i> ${esc(e.canvas)}</span><br><span class="cv-mono"><i class="cdot" style="background:${esc(e.ink)}"></i> ${esc(e.ink)}</span><br><span class="dim">${e.dark ? '深色主题' : '浅色主题'}</span>`)));
-      row('字体', list.map((e) => cell(e, e.fonts && e.fonts.length ? e.fonts.map((f) => `<span class="chip">${esc(f)}</span>`).join(' ') : '<span class="dim">—</span>')));
-      row('字号阶梯', list.map((e) => cell(e, e.sizes && e.sizes.length ? `<span class="cmp-val cv-mono">${e.sizes.join(' · ')}</span>` : '<span class="dim">—</span>')));
-      row('圆角', list.map((e) => cell(e, e.radii && e.radii.length ? `<span class="cmp-val cv-mono">${e.radii.join(' · ')}</span>` : '<span class="dim">—</span>')));
-      row('间距', list.map((e) => cell(e, e.spaces && e.spaces.length ? `<span class="cmp-val cv-mono">${e.spaces.join(' · ')}</span>` : '<span class="dim">—</span>')));
-      row('断点 / 动效', list.map((e) => cell(e, `<span class="cmp-val cv-mono">${(e.breakpoints || []).join(' / ') || '—'}</span><br><span class="cmp-val cv-mono">${(e.durations || []).join(' / ') || '—'}</span>`)));
-      row('行业 / 组织', list.map((e) => cell(e, `<span class="cmp-val">${esc(e.org || '—')}</span><br><span class="dim">${esc(e.industry || '—')}</span>`)));
-      row('原文', list.map((e) => cell(e, `<a href="sites/${esc(e.id)}.html">查看完整规范 →</a>${e.url ? ` · <a href="${esc(e.url)}" target="_blank" rel="noopener">原站</a>` : ''}`)));
-      board.innerHTML = `<div class="cmp-grid">${rows.join('')}</div>`;
-      $$('.cmp-x', board).forEach((b) => b.addEventListener('click', () => { cmpRemove(b.dataset.id); render(); }));
-      $$('.cmp-sw i', board).forEach((i) => i.addEventListener('click', () => copyText(i.dataset.hex, '已复制 ' + i.dataset.hex)));
-    }
-    render();
-  }
-})();
-</script>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="回到顶部"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>精选二十屏 · 一屏一份规范 — 规范精选</title>
+<meta name="description" content="二十份值得多看一眼的网站设计规范：一张真实首页实拍、一句设计判读、一组色板。上下滚动，一屏一份。">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#090a0e">
+<meta property="og:title" content="精选二十屏 · 一屏一份规范 — 规范精选">
+<meta property="og:description" content="二十份值得多看一眼的网站设计规范：一张真实首页实拍、一句设计判读、一组色板。上下滚动，一屏一份。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%232338c9'/%3E%3Cstop offset='1' stop-color='%236c8bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='13' y='13' width='17' height='17' rx='5' fill='%23fff'/%3E%3Crect x='34' y='13' width='17' height='17' rx='5' fill='%23fff' opacity='.55'/%3E%3Crect x='13' y='34' width='17' height='17' rx='5' fill='%23fff' opacity='.55'/%3E%3Ccircle cx='42.5' cy='42.5' r='8.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>(function(){try{var t=localStorage.getItem("sp-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+</head>
+<body data-page="picks" class="page-picks">
+<a class="skip-link" href="#deck">跳到主要内容</a>
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="规范精选 · 首页">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2338c9"/><stop offset="1" stop-color="#6c8bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff"/><rect x="17" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><rect x="6.5" y="17" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><circle cx="21.25" cy="21.25" r="4.25" fill="#fff"/></svg></span>
+      <span class="brand-t">规范精选<small>SPEC PICKS</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航"><a class="nav-link" href="index.html">首页</a><div class="nav-drop" data-drop>
+        <button class="nav-link nav-drop-btn" type="button" aria-expanded="false" aria-haspopup="true">六个基本功<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav-menu" role="menu" aria-label="六个基本功">
+          <div class="nav-menu-head"><span>SIX SKILLS</span><em>每一页只讲一件事</em></div>
+          <a href="color.html" class="nav-menu-item"><i>01</i><b>色彩</b><span>COLOR</span></a><a href="type.html" class="nav-menu-item"><i>02</i><b>字体</b><span>TYPE</span></a><a href="shape.html" class="nav-menu-item"><i>03</i><b>圆角</b><span>SHAPE</span></a><a href="space.html" class="nav-menu-item"><i>04</i><b>间距</b><span>SPACE</span></a><a href="layout.html" class="nav-menu-item"><i>05</i><b>断点</b><span>LAYOUT</span></a><a href="motion.html" class="nav-menu-item"><i>06</i><b>动效</b><span>MOTION</span></a>
+        </div>
+      </div><a class="nav-link is-active" href="picks.html" aria-current="page">精选二十屏</a><a class="nav-link" href="catalog.html">全部规范</a><a class="nav-link" href="about.html">方法</a></nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost btn-sm nav-index-btn" type="button" data-open-index>索引 <kbd>I</kbd></button>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换浅色 / 深色主题" title="切换浅色 / 深色">
+        <span class="tt-sun"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.8 12h2.4M18.8 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></span><span class="tt-moon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a7.2 7.2 0 1 0 10.8 10.8Z"/></svg></span>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开导航菜单" aria-expanded="false" data-menu-toggle><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main class="deck" id="deck">
+<h1 class="sr-only">精选二十屏 · 一屏一份网站设计规范</h1>
+<section class="slide" id="s-CN-001" data-id="CN-001" style="--pick-rgb:0,82,217">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">01</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-001</span>
+      </div>
+      <h2 class="slide-title">TDesign 企业级设计体系</h2>
+      <p class="slide-org">腾讯<span>·</span>互联网/企业软件<span>·</span>中国</p>
+      <p class="slide-note">白色展厅里只放一座钴蓝色的 T 字雕塑——6 个品牌色里，三个都是蓝。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0052d9"></i><em>#0052d9</em></span><span class="sp-sw"><i style="background:#059465"></i><em>#059465</em></span><span class="sp-sw"><i style="background:#cf6e2d"></i><em>#cf6e2d</em></span><span class="sp-sw"><i style="background:#c64751"></i><em>#c64751</em></span><span class="sp-sw"><i style="background:#4582e6"></i><em>#4582e6</em></span><span class="sp-sw"><i style="background:#366ef4"></i><em>#366ef4</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 100</dd></div>
+        <div><dt>字体</dt><dd>Arial · PingFang</dd></div>
+        <div><dt>圆角</dt><dd>3px · 12px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://tdesign.tencent.com/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-001.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://tdesign.tencent.com/" target="_blank" rel="noopener" aria-label="打开 TDesign 企业级设计体系 原站">
+        <img src="assets/picks/CN-001.webp" alt="TDesign 企业级设计体系 首页实拍" width="1280" height="800" loading="eager" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>tencent.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-002" data-id="CN-002" style="--pick-rgb:22,119,255">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">02</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-002</span>
+      </div>
+      <h2 class="slide-title">Ant Design</h2>
+      <p class="slide-org">阿里巴巴/蚂蚁集团<span>·</span>电商/金融/企业软件/数据可视化<span>·</span>中国</p>
+      <p class="slide-note">中性色全用纯黑透明度分级（.88 / .65 / .45 / .25），白底直达，蓝 #1677ff 只负责行动。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#1677ff"></i><em>#1677ff</em></span><span class="sp-sw"><i style="background:#4096ff"></i><em>#4096ff</em></span><span class="sp-sw"><i style="background:#ff4d4f"></i><em>#ff4d4f</em></span><span class="sp-sw"><i style="background:#e6f4ff"></i><em>#e6f4ff</em></span><span class="sp-sw"><i style="background:#0958d9"></i><em>#0958d9</em></span><span class="sp-sw"><i style="background:#faad14"></i><em>#faad14</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 100</dd></div>
+        <div><dt>字体</dt><dd>Inter · Roboto</dd></div>
+        <div><dt>圆角</dt><dd>6px · 4px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://ant.design/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-002.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://ant.design/" target="_blank" rel="noopener" aria-label="打开 Ant Design 原站">
+        <img src="assets/picks/CN-002.webp" alt="Ant Design 首页实拍" width="1280" height="800" loading="eager" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>ant.design</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-003" data-id="CN-003" style="--pick-rgb:10,89,247">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">03</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-003</span>
+      </div>
+      <h2 class="slide-title">HarmonyOS 设计总览</h2>
+      <p class="slide-org">华为<span>·</span>操作系统/终端/HMI<span>·</span>中国</p>
+      <p class="slide-note">总览页白底黑字，概念页全黑反白——同一套规范，一明一暗两副面孔。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0a59f7"></i><em>#0a59f7</em></span><span class="sp-sw"><i style="background:#5d97f7"></i><em>#5d97f7</em></span><span class="sp-sw"><i style="background:#d585ff"></i><em>#d585ff</em></span><span class="sp-sw"><i style="background:#335cf8"></i><em>#335cf8</em></span><span class="sp-sw"><i style="background:#2f47b8"></i><em>#2f47b8</em></span><span class="sp-sw"><i style="background:#007aff"></i><em>#007aff</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 100</dd></div>
+        <div><dt>字体</dt><dd>HarmonyOS · Inter</dd></div>
+        <div><dt>圆角</dt><dd>3px · 24px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://developer.huawei.com/consumer/cn/design/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-003.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://developer.huawei.com/consumer/cn/design/" target="_blank" rel="noopener" aria-label="打开 HarmonyOS 设计总览 原站">
+        <img src="assets/picks/CN-003.webp" alt="HarmonyOS 设计总览 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>huawei.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-GL-062" data-id="GL-062" style="--pick-rgb:15,108,189">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">04</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">GL-062</span>
+      </div>
+      <h2 class="slide-title">Fluent 2</h2>
+      <p class="slide-org">Microsoft<span>·</span>互联网/软件/设计系统<span>·</span>全球</p>
+      <p class="slide-note">暖灰做中性色，只留三个语义色点睛；彩色 3D 方块是页面全部的表情。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0f6cbd"></i><em>#0f6cbd</em></span><span class="sp-sw"><i style="background:#af4e63"></i><em>#af4e63</em></span><span class="sp-sw"><i style="background:#d13438"></i><em>#d13438</em></span><span class="sp-sw"><i style="background:#eecdeb"></i><em>#eecdeb</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 99.5</dd></div>
+        <div><dt>字体</dt><dd>Segoe UI · Inter</dd></div>
+        <div><dt>圆角</dt><dd>2px · 4px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://fluent2.microsoft.design" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/GL-062.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://fluent2.microsoft.design" target="_blank" rel="noopener" aria-label="打开 Fluent 2 原站">
+        <img src="assets/picks/GL-062.webp" alt="Fluent 2 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>microsoft.design</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-GL-063" data-id="GL-063" style="--pick-rgb:24,104,219">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">05</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">GL-063</span>
+      </div>
+      <h2 class="slide-title">Atlassian Design System</h2>
+      <p class="slide-org">Atlassian<span>·</span>互联网/软件/设计系统<span>·</span>全球</p>
+      <p class="slide-note">蓝色占掉 31.5% 的交互色，其余交给一组 accent 家族；标题大得像海报。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#1868db"></i><em>#1868db</em></span><span class="sp-sw"><i style="background:#1558bc"></i><em>#1558bc</em></span><span class="sp-sw"><i style="background:#4688ec"></i><em>#4688ec</em></span><span class="sp-sw"><i style="background:#144794"></i><em>#144794</em></span><span class="sp-sw"><i style="background:#4c6b1f"></i><em>#4c6b1f</em></span><span class="sp-sw"><i style="background:#af59e1"></i><em>#af59e1</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 98.5</dd></div>
+        <div><dt>字体</dt><dd>Inter</dd></div>
+        <div><dt>圆角</dt><dd>40px · 20px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://atlassian.design" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/GL-063.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://atlassian.design" target="_blank" rel="noopener" aria-label="打开 Atlassian Design System 原站">
+        <img src="assets/picks/GL-063.webp" alt="Atlassian Design System 首页实拍" width="800" height="500" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>atlassian.design</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-006" data-id="CN-006" style="--pick-rgb:0,100,250">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">06</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-006</span>
+      </div>
+      <h2 class="slide-title">Semi Design</h2>
+      <p class="slide-org">字节跳动/飞书<span>·</span>内容/企业协作/中后台<span>·</span>中国</p>
+      <p class="slide-note">Inter 在页面里出现 2772 次，PingFang SC 只出现 63 次——把字族写进规范。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0064fa"></i><em>#0064fa</em></span><span class="sp-sw"><i style="background:#ee6f6f"></i><em>#ee6f6f</em></span><span class="sp-sw"><i style="background:#6a3ac7"></i><em>#6a3ac7</em></span><span class="sp-sw"><i style="background:#a74afb"></i><em>#a74afb</em></span><span class="sp-sw"><i style="background:#087ea4"></i><em>#087ea4</em></span><span class="sp-sw"><i style="background:#3370ff"></i><em>#3370ff</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 98</dd></div>
+        <div><dt>字体</dt><dd>Inter · PingFang</dd></div>
+        <div><dt>圆角</dt><dd>12px · 8px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://semi.design/zh-CN/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-006.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://semi.design/zh-CN/" target="_blank" rel="noopener" aria-label="打开 Semi Design 原站">
+        <img src="assets/picks/CN-006.webp" alt="Semi Design 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>semi.design</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-GL-064" data-id="GL-064" style="--pick-rgb:8,135,43">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">07</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">GL-064</span>
+      </div>
+      <h2 class="slide-title">Primer</h2>
+      <p class="slide-org">GitHub<span>·</span>互联网/软件/设计系统<span>·</span>全球</p>
+      <p class="slide-note">页面以浅色为主，主按钮用绿色 #08872b；彩色只出现在插画和代码面板。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#08872b"></i><em>#08872b</em></span><span class="sp-sw"><i style="background:#0969da"></i><em>#0969da</em></span><span class="sp-sw"><i style="background:#0377ff"></i><em>#0377ff</em></span><span class="sp-sw"><i style="background:#0055d5"></i><em>#0055d5</em></span><span class="sp-sw"><i style="background:#cf2230"></i><em>#cf2230</em></span><span class="sp-sw"><i style="background:#ddf4ff"></i><em>#ddf4ff</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 97.5</dd></div>
+        <div><dt>字体</dt><dd>Inter</dd></div>
+        <div><dt>圆角</dt><dd>8px · 6px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://primer.style" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/GL-064.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://primer.style" target="_blank" rel="noopener" aria-label="打开 Primer 原站">
+        <img src="assets/picks/GL-064.webp" alt="Primer 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>primer.style</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-008" data-id="CN-008" style="--pick-rgb:83,150,255">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">08</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-008</span>
+      </div>
+      <h2 class="slide-title">NutUI</h2>
+      <p class="slide-org">京东<span>·</span>电商/零售/企业软件<span>·</span>中国</p>
+      <p class="slide-note">近黑画布 #060506 上只放一抹京东红 #e1251b，3D 立体字就是品牌色本身。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#5396ff"></i><em>#5396ff</em></span><span class="sp-sw"><i style="background:#00b2bd"></i><em>#00b2bd</em></span><span class="sp-sw"><i style="background:#2ceb85"></i><em>#2ceb85</em></span><span class="sp-sw"><i style="background:#e1251b"></i><em>#e1251b</em></span><span class="sp-sw"><i style="background:#586272"></i><em>#586272</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 96</dd></div>
+        <div><dt>字体</dt><dd>Roboto · PingFang</dd></div>
+        <div><dt>圆角</dt><dd>2px · 4px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://nutui.jd.com/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-008.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://nutui.jd.com/" target="_blank" rel="noopener" aria-label="打开 NutUI 原站">
+        <img src="assets/picks/CN-008.webp" alt="NutUI 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>jd.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-GL-066" data-id="GL-066" style="--pick-rgb:0,87,210">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">09</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">GL-066</span>
+      </div>
+      <h2 class="slide-title">Fiori</h2>
+      <p class="slide-org">SAP<span>·</span>云计算/企业软件<span>·</span>全球</p>
+      <p class="slide-note">品牌蓝 #0057d2 被拿来当文字墨色，深海军蓝 #223548 压阵，整页像一张排得很整齐的报表。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0057d2"></i><em>#0057d2</em></span><span class="sp-sw"><i style="background:#475e75"></i><em>#475e75</em></span><span class="sp-sw"><i style="background:#223548"></i><em>#223548</em></span><span class="sp-sw"><i style="background:#0040b0"></i><em>#0040b0</em></span><span class="sp-sw"><i style="background:#5b738b"></i><em>#5b738b</em></span><span class="sp-sw"><i style="background:#5d36ff"></i><em>#5d36ff</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 95.5</dd></div>
+        <div><dt>字体</dt><dd>Inter · Arial</dd></div>
+        <div><dt>圆角</dt><dd>12px · 8px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://experience.sap.com/fiori-design-web/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/GL-066.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://experience.sap.com/fiori-design-web/" target="_blank" rel="noopener" aria-label="打开 Fiori 原站">
+        <img src="assets/picks/GL-066.webp" alt="Fiori 首页实拍" width="800" height="500" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>sap.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-009" data-id="CN-009" style="--pick-rgb:22,93,255">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">10</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-009</span>
+      </div>
+      <h2 class="slide-title">Arco Design</h2>
+      <p class="slide-org">字节跳动/飞书<span>·</span>内容/企业协作/中后台<span>·</span>中国</p>
+      <p class="slide-note">品牌蓝 #165dff 管行动色，灰阶 #4e5969 管文字；连骨架屏的微光也是规范的一部分。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#165dff"></i><em>#165dff</em></span><span class="sp-sw"><i style="background:#4e5969"></i><em>#4e5969</em></span><span class="sp-sw"><i style="background:#00b42a"></i><em>#00b42a</em></span><span class="sp-sw"><i style="background:#f7ba1e"></i><em>#f7ba1e</em></span><span class="sp-sw"><i style="background:#4080ff"></i><em>#4080ff</em></span><span class="sp-sw"><i style="background:#0e42d2"></i><em>#0e42d2</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 94.75</dd></div>
+        <div><dt>字体</dt><dd>Fira · Inter</dd></div>
+        <div><dt>圆角</dt><dd>3px · 4px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://arco.design/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-009.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://arco.design/" target="_blank" rel="noopener" aria-label="打开 Arco Design 原站">
+        <img src="assets/picks/CN-009.webp" alt="Arco Design 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>arco.design</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-GL-067" data-id="GL-067" style="--pick-rgb:0,120,212">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">11</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">GL-067</span>
+      </div>
+      <h2 class="slide-title">Fluent UI</h2>
+      <p class="slide-org">Microsoft<span>·</span>互联网/软件/设计系统<span>·</span>全球</p>
+      <p class="slide-note">黑底白字，「Fluent」白、「UI」走青绿渐变——微软把设计系统写成一页宣言。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0078d4"></i><em>#0078d4</em></span><span class="sp-sw"><i style="background:#3ac9c9"></i><em>#3ac9c9</em></span><span class="sp-sw"><i style="background:#6ee7a0"></i><em>#6ee7a0</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 94.5</dd></div>
+        <div><dt>字体</dt><dd>Segoe UI · Inter</dd></div>
+        <div><dt>圆角</dt><dd>2px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://developer.microsoft.com/en-us/fluentui" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/GL-067.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://developer.microsoft.com/en-us/fluentui" target="_blank" rel="noopener" aria-label="打开 Fluent UI 原站">
+        <img src="assets/picks/GL-067.webp" alt="Fluent UI 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>microsoft.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-010" data-id="CN-010" style="--pick-rgb:38,96,255">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">12</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-010</span>
+      </div>
+      <h2 class="slide-title">HiUI 5.0</h2>
+      <p class="slide-org">小米<span>·</span>终端/IoT/汽车/企业软件<span>·</span>中国</p>
+      <p class="slide-note">一整面 #2660ff 的蓝底上只写一个数字：50。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#2660ff"></i><em>#2660ff</em></span><span class="sp-sw"><i style="background:#5f6a7a"></i><em>#5f6a7a</em></span><span class="sp-sw"><i style="background:#7d97ef"></i><em>#7d97ef</em></span><span class="sp-sw"><i style="background:#1d3fb8"></i><em>#1d3fb8</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 94</dd></div>
+        <div><dt>字体</dt><dd>Inter · Roboto</dd></div>
+        <div><dt>圆角</dt><dd>4px · 3px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://xiaomi.github.io/hiui/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-010.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://xiaomi.github.io/hiui/" target="_blank" rel="noopener" aria-label="打开 HiUI 5.0 原站">
+        <img src="assets/picks/CN-010.webp" alt="HiUI 5.0 首页实拍" width="800" height="500" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>xiaomi.github.io</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-019" data-id="CN-019" style="--pick-rgb:255,103,0">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">13</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-019</span>
+      </div>
+      <h2 class="slide-title">HyperOS 系统体验参考</h2>
+      <p class="slide-org">小米<span>·</span>终端/IoT/汽车/企业软件<span>·</span>中国</p>
+      <p class="slide-note">10 条蓝色渐变从 #0d8ff9 流向 #01d5fd，纯黑画布上只留一道光。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#ff6700"></i><em>#ff6700</em></span><span class="sp-sw"><i style="background:#f95b06"></i><em>#f95b06</em></span><span class="sp-sw"><i style="background:#2655ff"></i><em>#2655ff</em></span><span class="sp-sw"><i style="background:#0d8ff9"></i><em>#0d8ff9</em></span><span class="sp-sw"><i style="background:#01d5fd"></i><em>#01d5fd</em></span><span class="sp-sw"><i style="background:#0076ff"></i><em>#0076ff</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 91.2</dd></div>
+        <div><dt>字体</dt><dd>MiSans · Inter</dd></div>
+        <div><dt>圆角</dt><dd>4px · 12px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://www.mi.com/global/hyperos/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-019.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://www.mi.com/global/hyperos/" target="_blank" rel="noopener" aria-label="打开 HyperOS 系统体验参考 原站">
+        <img src="assets/picks/CN-019.webp" alt="HyperOS 系统体验参考 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>mi.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-020" data-id="CN-020" style="--pick-rgb:22,36,255">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">14</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-020</span>
+      </div>
+      <h2 class="slide-title">Mand Mobile</h2>
+      <p class="slide-org">滴滴<span>·</span>出行/金融/地图<span>·</span>中国</p>
+      <p class="slide-note">淡紫画布 #f0f0fe 配 16px 圆角，滴滴把金服工具站做得不那么工具。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#1624ff"></i><em>#1624ff</em></span><span class="sp-sw"><i style="background:#061a33"></i><em>#061a33</em></span><span class="sp-sw"><i style="background:#2f86f6"></i><em>#2f86f6</em></span><span class="sp-sw"><i style="background:#314659"></i><em>#314659</em></span><span class="sp-sw"><i style="background:#c2d8ff"></i><em>#c2d8ff</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 91</dd></div>
+        <div><dt>字体</dt><dd>Helvetica Neue · Arial</dd></div>
+        <div><dt>圆角</dt><dd>16px · 8px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://didi.github.io/mand-mobile/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-020.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://didi.github.io/mand-mobile/" target="_blank" rel="noopener" aria-label="打开 Mand Mobile 原站">
+        <img src="assets/picks/CN-020.webp" alt="Mand Mobile 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>didi.github.io</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-GL-070" data-id="GL-070" style="--pick-rgb:0,102,204">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">15</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">GL-070</span>
+      </div>
+      <h2 class="slide-title">Designers Italia</h2>
+      <p class="slide-org">Italian Public Administration<span>·</span>政府/公共服务<span>·</span>全球</p>
+      <p class="slide-note">白底、近黑墨、欧盟政务蓝 #06C，橙色只出现在主视觉插画里。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0066cc"></i><em>#0066cc</em></span><span class="sp-sw"><i style="background:#004d99"></i><em>#004d99</em></span><span class="sp-sw"><i style="background:#30475f"></i><em>#30475f</em></span><span class="sp-sw"><i style="background:#0052a3"></i><em>#0052a3</em></span><span class="sp-sw"><i style="background:#003366"></i><em>#003366</em></span><span class="sp-sw"><i style="background:#5d7083"></i><em>#5d7083</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 92.5</dd></div>
+        <div><dt>字体</dt><dd>Roboto · Inter</dd></div>
+        <div><dt>圆角</dt><dd>4px · 16px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://designers.italia.it" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/GL-070.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://designers.italia.it" target="_blank" rel="noopener" aria-label="打开 Designers Italia 原站">
+        <img src="assets/picks/GL-070.webp" alt="Designers Italia 首页实拍" width="800" height="500" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>italia.it</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-GL-074" data-id="GL-074" style="--pick-rgb:0,112,243">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">16</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">GL-074</span>
+      </div>
+      <h2 class="slide-title">Geist</h2>
+      <p class="slide-org">Vercel<span>·</span>互联网/软件/设计系统<span>·</span>全球</p>
+      <p class="slide-note">黑白灰打底，一条彩虹色线收尾；描边只用 1px 的 #ebebeb。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#0070f3"></i><em>#0070f3</em></span><span class="sp-sw"><i style="background:#0072f5"></i><em>#0072f5</em></span><span class="sp-sw"><i style="background:#ae292f"></i><em>#ae292f</em></span><span class="sp-sw"><i style="background:#7c1316"></i><em>#7c1316</em></span><span class="sp-sw"><i style="background:#eb367f"></i><em>#eb367f</em></span><span class="sp-sw"><i style="background:#7928ca"></i><em>#7928ca</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 90.5</dd></div>
+        <div><dt>字体</dt><dd>Inter · Menlo</dd></div>
+        <div><dt>圆角</dt><dd>2px · 8px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://vercel.com/geist" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/GL-074.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://vercel.com/geist" target="_blank" rel="noopener" aria-label="打开 Geist 原站">
+        <img src="assets/picks/GL-074.webp" alt="Geist 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>vercel.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-025" data-id="CN-025" style="--pick-rgb:18,18,18">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">17</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-025</span>
+      </div>
+      <h2 class="slide-title">OPPO Design Center</h2>
+      <p class="slide-org">OPPO<span>·</span>终端/汽车/内容生态<span>·</span>中国</p>
+      <p class="slide-note">整页去色：只剩黑白两极与 6 档透明度，颜色全部交给产品照片。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#121212"></i><em>#121212</em></span><span class="sp-sw"><i style="background:#252a35"></i><em>#252a35</em></span><span class="sp-sw"><i style="background:#ffffff"></i><em>#ffffff</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 90</dd></div>
+        <div><dt>字体</dt><dd>Inter · OPPO Sans</dd></div>
+        <div><dt>圆角</dt><dd>13px · 13.0001px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://design-center.oppo.com/cn/product" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-025.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://design-center.oppo.com/cn/product" target="_blank" rel="noopener" aria-label="打开 OPPO Design Center 原站">
+        <img src="assets/picks/CN-025.webp" alt="OPPO Design Center 首页实拍" width="800" height="500" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>oppo.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-014" data-id="CN-014" style="--pick-rgb:21,91,212">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">18</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-014</span>
+      </div>
+      <h2 class="slide-title">Zan Design System</h2>
+      <p class="slide-org">有赞<span>·</span>电商/SaaS<span>·</span>中国</p>
+      <p class="slide-note">一条 #155bd4 → #3b83ff 的蓝渐变留给 CTA，其余是灰蓝与留白。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#155bd4"></i><em>#155bd4</em></span><span class="sp-sw"><i style="background:#3b83ff"></i><em>#3b83ff</em></span><span class="sp-sw"><i style="background:#4db8ff"></i><em>#4db8ff</em></span><span class="sp-sw"><i style="background:#d2dce9"></i><em>#d2dce9</em></span><span class="sp-sw"><i style="background:#303047"></i><em>#303047</em></span><span class="sp-sw"><i style="background:#6b7e99"></i><em>#6b7e99</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 92</dd></div>
+        <div><dt>字体</dt><dd>Arial · Inter</dd></div>
+        <div><dt>圆角</dt><dd>2px · 4px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://design.youzan.com/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-014.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://design.youzan.com/" target="_blank" rel="noopener" aria-label="打开 Zan Design System 原站">
+        <img src="assets/picks/CN-014.webp" alt="Zan Design System 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>youzan.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-CN-004" data-id="CN-004" style="--pick-rgb:87,107,149">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">19</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">CN-004</span>
+      </div>
+      <h2 class="slide-title">微信小程序设计指南</h2>
+      <p class="slide-org">腾讯/微信<span>·</span>社交/小程序/游戏<span>·</span>中国</p>
+      <p class="slide-note">四级灰阶文字，加一个链接蓝 #576b95；品牌绿 #07c160 只在点睛处出现。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#576b95"></i><em>#576b95</em></span><span class="sp-sw"><i style="background:#07c160"></i><em>#07c160</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>深度 · 评分 99</dd></div>
+        <div><dt>字体</dt><dd>Consolas · Inter</dd></div>
+        <div><dt>圆角</dt><dd>3px · 4px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://developers.weixin.qq.com/miniprogram/design/" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/CN-004.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://developers.weixin.qq.com/miniprogram/design/" target="_blank" rel="noopener" aria-label="打开 微信小程序设计指南 原站">
+        <img src="assets/picks/CN-004.webp" alt="微信小程序设计指南 首页实拍" width="1280" height="800" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>qq.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide" id="s-AI-012" data-id="AI-012" style="--pick-rgb:59,99,251">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner">
+    <div class="slide-copy">
+      <div class="slide-top">
+        <span class="slide-no">20</span><span class="slide-of">/ 20</span>
+        <span class="slide-id">AI-012</span>
+      </div>
+      <h2 class="slide-title">Adobe Firefly</h2>
+      <p class="slide-org">Adobe<span>·</span>AI/图像生成<span>·</span>全球</p>
+      <p class="slide-note">首屏是一块铺满生成作品的大视频，主色 #3b63fb 只留给按钮；胶囊圆角 999px。</p>
+      <div class="slide-palette">
+        <span class="sp-sw"><i style="background:#3b63fb"></i><em>#3b63fb</em></span>
+      </div>
+      <dl class="slide-meta">
+        <div><dt>提取</dt><dd>自动提取</dd></div>
+        <div><dt>字体</dt><dd>Adobe Clean · Adobe Clean Display Black</dd></div>
+        <div><dt>圆角</dt><dd>999px · 20px</dd></div>
+      </dl>
+      <div class="slide-actions">
+        <a class="btn btn-main btn-sm" href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener">打开原站 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn btn-ghost btn-sm" href="https://linjunwu985-alt.github.io/design-spec-atlas/atlas/sites/AI-012.html" target="_blank" rel="noopener">完整规范 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="slide-figure">
+      <a class="shot-frame" href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener" aria-label="打开 Adobe Firefly 原站">
+        <img src="assets/picks/AI-012.webp" alt="Adobe Firefly 首页实拍" width="800" height="500" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span>首页实拍 · 2026-12-13</span><span>adobe.com</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide slide-end" id="s-end">
+  <div class="slide-bg" aria-hidden="true"></div>
+  <div class="slide-inner slide-inner-end">
+    <p class="kicker">END · 二十屏看完了</p>
+    <h2>还有 594 份规范，<br><span class="muted">在索引里等你。</span></h2>
+    <p class="lead">按名称、机构、行业或色值搜索，或者回到六个基本功，弄明白这些页面为什么长这样。</p>
+    <div class="hero-actions">
+      <a class="btn btn-main" href="catalog.html">搜索全部 614 份 <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span></a>
+      <a class="btn btn-ghost" href="index.html#skills">回到六个基本功 <span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="deck-hud" aria-hidden="false">
+  <span class="hud-count"><b id="deckNow">01</b> / 20</span>
+  <span class="hud-title" id="deckTitle">TDesign 企业级设计体系</span>
+  <button class="hud-idx" type="button" data-open-index><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg> 索引</button>
+</div>
+<aside class="deck-rail" id="deckRail" aria-label="精选进度"><button type="button" data-goto="s-CN-001" aria-label="跳到 01 TDesign 企业级设计体系" title="01 TDesign 企业级设计体系"></button><button type="button" data-goto="s-CN-002" aria-label="跳到 02 Ant Design" title="02 Ant Design"></button><button type="button" data-goto="s-CN-003" aria-label="跳到 03 HarmonyOS 设计总览" title="03 HarmonyOS 设计总览"></button><button type="button" data-goto="s-GL-062" aria-label="跳到 04 Fluent 2" title="04 Fluent 2"></button><button type="button" data-goto="s-GL-063" aria-label="跳到 05 Atlassian Design System" title="05 Atlassian Design System"></button><button type="button" data-goto="s-CN-006" aria-label="跳到 06 Semi Design" title="06 Semi Design"></button><button type="button" data-goto="s-GL-064" aria-label="跳到 07 Primer" title="07 Primer"></button><button type="button" data-goto="s-CN-008" aria-label="跳到 08 NutUI" title="08 NutUI"></button><button type="button" data-goto="s-GL-066" aria-label="跳到 09 Fiori" title="09 Fiori"></button><button type="button" data-goto="s-CN-009" aria-label="跳到 10 Arco Design" title="10 Arco Design"></button><button type="button" data-goto="s-GL-067" aria-label="跳到 11 Fluent UI" title="11 Fluent UI"></button><button type="button" data-goto="s-CN-010" aria-label="跳到 12 HiUI 5.0" title="12 HiUI 5.0"></button><button type="button" data-goto="s-CN-019" aria-label="跳到 13 HyperOS 系统体验参考" title="13 HyperOS 系统体验参考"></button><button type="button" data-goto="s-CN-020" aria-label="跳到 14 Mand Mobile" title="14 Mand Mobile"></button><button type="button" data-goto="s-GL-070" aria-label="跳到 15 Designers Italia" title="15 Designers Italia"></button><button type="button" data-goto="s-GL-074" aria-label="跳到 16 Geist" title="16 Geist"></button><button type="button" data-goto="s-CN-025" aria-label="跳到 17 OPPO Design Center" title="17 OPPO Design Center"></button><button type="button" data-goto="s-CN-014" aria-label="跳到 18 Zan Design System" title="18 Zan Design System"></button><button type="button" data-goto="s-CN-004" aria-label="跳到 19 微信小程序设计指南" title="19 微信小程序设计指南"></button><button type="button" data-goto="s-AI-012" aria-label="跳到 20 Adobe Firefly" title="20 Adobe Firefly"></button></aside>
+
+<dialog class="index-dialog" id="indexDialog" aria-labelledby="idxTitle">
+  <div class="idx-panel">
+    <div class="idx-head">
+      <div class="idx-title"><h2 id="idxTitle">精选索引</h2><p>20 屏 · 按编号排列</p></div>
+      <label class="idx-search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="idxSearch" type="search" placeholder="搜索名称、机构或编号…" autocomplete="off"></label>
+      <button class="icon-btn" type="button" id="idxClose" aria-label="关闭索引"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="idx-grid" id="idxGrid"><button class="idx-card" type="button" data-goto="s-CN-001" data-q="tdesign 企业级设计体系 腾讯 01 互联网/企业软件">
+    <span class="idx-thumb"><img src="assets/picks/CN-001.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>01</i>TDesign 企业级设计体系</b><em>腾讯</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-002" data-q="ant design 阿里巴巴/蚂蚁集团 02 电商/金融/企业软件/数据可视化">
+    <span class="idx-thumb"><img src="assets/picks/CN-002.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>02</i>Ant Design</b><em>阿里巴巴/蚂蚁集团</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-003" data-q="harmonyos 设计总览 华为 03 操作系统/终端/hmi">
+    <span class="idx-thumb"><img src="assets/picks/CN-003.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>03</i>HarmonyOS 设计总览</b><em>华为</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-GL-062" data-q="fluent 2 microsoft 04 互联网/软件/设计系统">
+    <span class="idx-thumb"><img src="assets/picks/GL-062.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>04</i>Fluent 2</b><em>Microsoft</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-GL-063" data-q="atlassian design system atlassian 05 互联网/软件/设计系统">
+    <span class="idx-thumb"><img src="assets/picks/GL-063.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>05</i>Atlassian Design System</b><em>Atlassian</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-006" data-q="semi design 字节跳动/飞书 06 内容/企业协作/中后台">
+    <span class="idx-thumb"><img src="assets/picks/CN-006.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>06</i>Semi Design</b><em>字节跳动/飞书</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-GL-064" data-q="primer github 07 互联网/软件/设计系统">
+    <span class="idx-thumb"><img src="assets/picks/GL-064.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>07</i>Primer</b><em>GitHub</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-008" data-q="nutui 京东 08 电商/零售/企业软件">
+    <span class="idx-thumb"><img src="assets/picks/CN-008.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>08</i>NutUI</b><em>京东</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-GL-066" data-q="fiori sap 09 云计算/企业软件">
+    <span class="idx-thumb"><img src="assets/picks/GL-066.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>09</i>Fiori</b><em>SAP</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-009" data-q="arco design 字节跳动/飞书 10 内容/企业协作/中后台">
+    <span class="idx-thumb"><img src="assets/picks/CN-009.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>10</i>Arco Design</b><em>字节跳动/飞书</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-GL-067" data-q="fluent ui microsoft 11 互联网/软件/设计系统">
+    <span class="idx-thumb"><img src="assets/picks/GL-067.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>11</i>Fluent UI</b><em>Microsoft</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-010" data-q="hiui 5.0 小米 12 终端/iot/汽车/企业软件">
+    <span class="idx-thumb"><img src="assets/picks/CN-010.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>12</i>HiUI 5.0</b><em>小米</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-019" data-q="hyperos 系统体验参考 小米 13 终端/iot/汽车/企业软件">
+    <span class="idx-thumb"><img src="assets/picks/CN-019.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>13</i>HyperOS 系统体验参考</b><em>小米</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-020" data-q="mand mobile 滴滴 14 出行/金融/地图">
+    <span class="idx-thumb"><img src="assets/picks/CN-020.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>14</i>Mand Mobile</b><em>滴滴</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-GL-070" data-q="designers italia italian public administration 15 政府/公共服务">
+    <span class="idx-thumb"><img src="assets/picks/GL-070.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>15</i>Designers Italia</b><em>Italian Public Administration</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-GL-074" data-q="geist vercel 16 互联网/软件/设计系统">
+    <span class="idx-thumb"><img src="assets/picks/GL-074.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>16</i>Geist</b><em>Vercel</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-025" data-q="oppo design center oppo 17 终端/汽车/内容生态">
+    <span class="idx-thumb"><img src="assets/picks/CN-025.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>17</i>OPPO Design Center</b><em>OPPO</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-014" data-q="zan design system 有赞 18 电商/saas">
+    <span class="idx-thumb"><img src="assets/picks/CN-014.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>18</i>Zan Design System</b><em>有赞</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-CN-004" data-q="微信小程序设计指南 腾讯/微信 19 社交/小程序/游戏">
+    <span class="idx-thumb"><img src="assets/picks/CN-004.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>19</i>微信小程序设计指南</b><em>腾讯/微信</em></span>
+  </button><button class="idx-card" type="button" data-goto="s-AI-012" data-q="adobe firefly adobe 20 ai/图像生成">
+    <span class="idx-thumb"><img src="assets/picks/AI-012.webp" alt="" loading="lazy" decoding="async"></span>
+    <span class="idx-copy"><b><i>20</i>Adobe Firefly</b><em>Adobe</em></span>
+  </button></div>
+    <p class="idx-empty" id="idxEmpty" hidden>没有匹配的一屏。</p>
+  </div>
+</dialog>
+<footer class="site-footer site-footer-compact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="规范精选 · 首页"><span class="brand-mark"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2338c9"/><stop offset="1" stop-color="#6c8bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm)"/><rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff"/><rect x="17" y="6.5" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><rect x="6.5" y="17" width="8.5" height="8.5" rx="2.6" fill="#fff" opacity=".55"/><circle cx="21.25" cy="21.25" r="4.25" fill="#fff"/></svg></span><span class="brand-t">规范精选<small>SPEC PICKS</small></span></a>
+        <p>从 614 份网站设计规范里，挑出值得多看一眼的。每页只讲一件事。</p>
+        <button class="theme-pill" type="button" data-theme-toggle aria-label="切换浅色 / 深色主题"><span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.8 12h2.4M18.8 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>浅色</span><span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a7.2 7.2 0 1 0 10.8 10.8Z"/></svg>深色</span></button>
+      </div>
+      <div class="foot-col">
+        <h4>六个基本功</h4>
+        <a href="color.html"><i>01</i>色彩</a><a href="type.html"><i>02</i>字体</a><a href="shape.html"><i>03</i>圆角</a><a href="space.html"><i>04</i>间距</a><a href="layout.html"><i>05</i>断点</a><a href="motion.html"><i>06</i>动效</a>
+      </div>
+      <div class="foot-col">
+        <h4>图册</h4>
+        <a href="picks.html">精选二十屏</a>
+        <a href="catalog.html">全部 614 份</a>
+        <a href="about.html">方法与口径</a>
+      </div>
+      <div class="foot-col">
+        <h4>数据</h4>
+        <span>614 份规范</span>
+        <span>560 张首页实拍</span>
+        <span>59 份深度提取</span>
+        <span>195 份 CSS 级实证</span>
+        <span>更新于 2026-12-27</span>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <span>© 2026 规范精选 · SPEC PICKS</span>
+      <span>首页实拍 2026-12-13 · 学习研究用途 · 版权归各站点所有</span>
+    </div>
+    <div class="foot-word" aria-hidden="true">SPEC PICKS.</div>
+  </div>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="回到顶部"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
